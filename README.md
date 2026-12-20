@@ -1,0 +1,2 @@
+# REAL Video Collector V1
+Déployer sur Streamlit Community Cloud, branche main, entrée app.py. Ajouter COLLECTOR_PASSWORD dans Advanced settings > Secrets. Ne jamais publier de secrets. FFmpeg est installé via packages.txt. Les collectes sont séquentielles et temporaires; export ZIP limité à 200 Mo. Les restrictions réseau peuvent empêcher la collecte. Drive, Supabase et API de pilotage ne sont pas encore intégrés. Utiliser les contenus autorisés.
